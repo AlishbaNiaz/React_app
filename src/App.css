@@ -596,3 +596,65 @@ grid-template-columns:1fr;
 }
 
 }
+/* ==========================
+   Greeting Section
+========================== */
+
+.greeting{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    margin:25px 0;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    background:linear-gradient(135deg,#4F46E5,#2563EB);
+
+    color:white;
+
+    box-shadow:0 8px 20px rgba(79,70,229,.25);
+}
+
+.greeting h2{
+    font-size:32px;
+    margin-bottom:8px;
+}
+
+.greeting p{
+    font-size:17px;
+    opacity:.95;
+}
+
+.greeting-date{
+    text-align:right;
+}
+
+.greeting-date h3{
+    font-size:22px;
+}
+
+.greeting-date span{
+    font-size:15px;
+    opacity:.9;
+}
+
+.dark .greeting{
+    background:linear-gradient(135deg,#1E3A8A,#111827);
+}
+
+@media(max-width:768px){
+
+.greeting{
+    flex-direction:column;
+    gap:15px;
+    text-align:center;
+}
+
+.greeting-date{
+    text-align:center;
+}
+
+}

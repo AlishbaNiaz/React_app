@@ -7,6 +7,7 @@ import AddTask from "./components/AddTask";
 import Filter from "./components/Filter";
 import TaskList from "./components/TaskList";
 import Progress from "./components/Progress";
+import Greeting from "./components/Greeting";
 
 function App() {
   const [tasks, setTasks] = useState([]);
@@ -45,6 +46,8 @@ function App() {
   return (
     <div className={darkMode ? "app dark" : "app"}>
       <Header darkMode={darkMode} setDarkMode={setDarkMode} />
+
+       <Greeting />
 
       <SearchBar search={search} setSearch={setSearch} />
 
